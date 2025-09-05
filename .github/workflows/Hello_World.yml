@@ -1,0 +1,28 @@
+name: Hello World Workflow
+
+on: 
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  hello_world_job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Print Hello World
+        run: echo "Hello, World!"
+    
+  Demo_job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print Demo Job Message
+        run: echo "This is a demo job!"
